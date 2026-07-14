@@ -1,0 +1,6 @@
+import 'package:flutter/material.dart';
+class AppTheme {
+  static const seed = Color(0xFF6C5CE7);
+  static ThemeData light() => ThemeData(useMaterial3: true, colorScheme: ColorScheme.fromSeed(seedColor: seed), cardTheme: const CardThemeData(elevation: 0, margin: EdgeInsets.all(12)));
+  static ThemeData dark() => ThemeData(useMaterial3: true, colorScheme: ColorScheme.fromSeed(seedColor: seed, brightness: Brightness.dark), cardTheme: const CardThemeData(elevation: 0, margin: EdgeInsets.all(12)));
+}

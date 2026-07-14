@@ -1,0 +1,1 @@
+{"scripts":{"check":"node --check backend/src/server.js && node --check backend/src/db.js && node --check backend/src/routes.js"},"devDependencies":{}}
